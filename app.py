@@ -100,4 +100,4 @@ st.bar_chart(chart_data)
 
 st.markdown("---")
 
-st.caption("Huỳnh Thị HẢO: 049308006491")
+st.caption("Người tạo:Huỳnh Thị HẢO|MSSV: 049308006491")
